@@ -1,0 +1,3 @@
+<!-- Coordinate-system reference only. The application creates the Google
+     CesiumTilesetNode directly, avoiding osgEarth's default terrain state. -->
+<map name="WGS84 camera reference"/>

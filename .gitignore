@@ -1,0 +1,25 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# CMake and compiler output
+/build*/
+/out/
+CMakeUserPresets.json
+compile_commands.json
+*.o
+*.obj
+*.log
+
+# Locally downloaded or built dependencies
+/third_party/
+
+# Editors, tools, and operating systems
+/.cache/
+/.vscode/
+/.idea/
+.DS_Store
+
+# Agent doc
+/TODO

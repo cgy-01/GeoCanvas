@@ -6,12 +6,12 @@ Breaking the boundaries between macro and micro, GeoCanvas delivers **seamless r
 
 <table>
   <tr>
-    <td><img src="PNG/image-0.png" alt="GeoCanvas screenshot 1"></td>
-    <td><img src="PNG/image-1.png" alt="GeoCanvas screenshot 2"></td>
+    <td><img src="png/image-0.png" alt="GeoCanvas screenshot 1"></td>
+    <td><img src="png/image-1.png" alt="GeoCanvas screenshot 2"></td>
   </tr>
   <tr>
-    <td><img src="PNG/image-2.png" alt="GeoCanvas screenshot 3"></td>
-    <td><img src="PNG/image-3.png" alt="GeoCanvas screenshot 4"></td>
+    <td><img src="png/image-2.png" alt="GeoCanvas screenshot 3"></td>
+    <td><img src="png/image-3.png" alt="GeoCanvas screenshot 4"></td>
   </tr>
 </table>
 
